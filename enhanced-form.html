@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced HTML5 Form</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        header, main, footer {
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #d8c6c6;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #d8c6c6
+        }
+        fieldset {
+            margin-bottom: 15px;
+            padding: 10px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin-top: 8px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 6px;
+            margin-top: 4px;
+        }
+        .readonly-field {
+            background-color: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Enhanced HTML5 Form Demo</h1>
+    <p>This page demonstrates the use of lists, tables, media and a complete HTML5 form with various attributes and validation features.</p>
+</header>
+
+<main>
+    <!-- List Example -->
+    <section>
+        <h2>Steps to Complete the Form</h2>
+        <ol>
+            <li>Review the required information.</li>
+            <li>Fill in all the fields marked with an asterisk (*).</li>
+            <li>Submit the form for processing.</li>
+        </ol>
+    </section>
+
+    <!-- Table Example -->
+    <section>
+        <h2>Sample Event Schedule</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Activity</th>
+                    <th>Location</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>09:00 AM</td>
+                    <td>Registration</td>
+                    <td>Conference Room 101</td>
+                </tr>
+                <tr>
+                    <td>10:00 AM</td>
+                    <td>Opening Speech</td>
+                    <td>Auditorium</td>
+                </tr>
+                <tr>
+                    <td>11:00 AM</td>
+                    <td>Workshop</td>
+                    <td>Conference Room 204</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Media Example -->
+    <section>
+        <h2>Event Introduction Video</h2>
+        <video controls width="480">
+            <source src="https://youtu.be/z1TZUJI50Hw?si=w2Wq_LsaLMmq_r-e" type="video/mp4">
+            
+        </video>
+    </section>
+
+    <!-- Form Example -->
+    <section>
+        <h2>Registration Form</h2>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Joy Raha" required minlength="3">
+
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="you@gmail.com" required autocomplete="email">
+
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="0712 345 678" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+
+                <label for="membership">Membership ID (Read Only)</label>
+                <input type="text" id="membership" name="membership" value="Pax-001" readonly class="readonly-field">
+            </fieldset>
+
+            <fieldset>
+                <legend>Event Preferences</legend>
+
+                <label for="meal">Meal Preference *</label>
+                <select id="meal" name="meal" required>
+                    <option value="">Select an option</option>
+                    <option value="veg">Vegetarian</option>
+                    <option value="nonveg">Non-Vegetarian</option>
+                    <option value="vegan">Vegan</option>
+                </select>
+
+                <label for="comments">Additional Comments</label>
+                <textarea id="comments" name="comments" placeholder="Write any special requests here..." rows="4"></textarea>
+            </fieldset>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Your trusted event planner. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+
